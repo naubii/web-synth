@@ -1,10 +1,10 @@
 # web-synth
 
-[![CI](https://github.com/neubauerlukas207-cell/web-synth/actions/workflows/ci.yml/badge.svg)](https://github.com/neubauerlukas207-cell/web-synth/actions/workflows/ci.yml)
+[![CI](https://github.com/naubii/web-synth/actions/workflows/ci.yml/badge.svg)](https://github.com/naubii/web-synth/actions/workflows/ci.yml)
 
 Hudební studio v prohlížeči nad **Web Audio API** – krokový sekvencer bicích se swingem, polyfonní syntezátor s rezonančním filtrem, ADSR a LFO, klavírní roll, delay a reverb. Všechny zvuky se syntetizují za běhu (žádné samply) a celý pattern se vejde do **odkazu**, takže se dá poslat dál.
 
-**Živé demo: <https://neubauerlukas207-cell.github.io/web-synth/>**
+**Živé demo: <https://naubii.github.io/web-synth/>**
 
 ![web-synth – sekvencer, klavírní roll, syntezátor a spektrum](docs/screenshot.png)
 
